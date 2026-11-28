@@ -88,7 +88,7 @@ while True:
     e = pygame.event.wait()
     if e.type == pygame.QUIT:
             break
-    pygame.time.Clock().tick(60)
+    pygame.time.Clock().tick(6)
 pygame.quit()
 
 

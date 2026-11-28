@@ -7,8 +7,8 @@ class Settings:
         self.width = 800
         self.height = 600
         self.fps = 60
-        self.triangle_size = 20
-        self.projectile_speed = 5
+        self.triangle_size = 55
+        self.projectile_speed = 8
         self.colors = {
             'white': (255, 255, 255),
             'black': (0, 0, 0),
